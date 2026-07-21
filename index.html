@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>돌돌이 | 풀스택개발자</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased">
+
+<header class="fixed top-0 inset-x-0 z-50 backdrop-blur bg-slate-950/70 border-b border-white/10">
+  <nav class="w-full px-6 h-16 flex items-center justify-between">
+    <a href="#top" class="font-bold text-2xl gradient-text">돌돌이</a>
+    <ul class="hidden md:flex items-center gap-8 text-base text-slate-300">
+      <li><a href="#about" class="hover:text-white transition-colors">소개</a></li>
+      <li><a href="#skills" class="hover:text-white transition-colors">기술 스택</a></li>
+      <li><a href="#projects" class="hover:text-white transition-colors">프로젝트</a></li>
+      <li><a href="#contact" class="hover:text-white transition-colors">연락처</a></li>
+    </ul>
+    <button id="menu-btn" aria-label="메뉴 열기" class="md:hidden text-slate-200">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </nav>
+  <ul id="mobile-menu" class="hidden md:hidden flex flex-col gap-1 px-6 pb-4 text-sm text-slate-300">
+    <li><a href="#about" class="block py-2 hover:text-white">소개</a></li>
+    <li><a href="#skills" class="block py-2 hover:text-white">기술 스택</a></li>
+    <li><a href="#projects" class="block py-2 hover:text-white">프로젝트</a></li>
+    <li><a href="#contact" class="block py-2 hover:text-white">연락처</a></li>
+  </ul>
+</header>
+
+<main id="top">
+
+  <section class="min-h-screen flex flex-col items-center justify-center text-center px-6 py-24 hero-bg">
+    <div class="profile-avatar fade-in">돌</div>
+
+    <h1 class="text-5xl md:text-6xl font-extrabold mt-8 mb-4 fade-in">
+      <span class="gradient-text">돌돌이</span>
+    </h1>
+    <p class="max-w-md text-slate-400 mb-10 fade-in">
+      풀스택개발자 · 팀장<br>
+      계정권한관리 제품을 만드는 회사에서 3팀을 이끌고 있습니다.
+    </p>
+
+    <div class="w-full max-w-md rounded-3xl border border-white/10 bg-white/5 p-4 space-y-3 fade-in">
+      <a href="mailto:moonleaf.nets@gmail.com" class="link-row">
+        <span class="blur-sensitive">moonleaf.nets@gmail.com</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+      </a>
+      <a href="tel:010-6395-0029" class="link-row">
+        <span class="blur-sensitive">010-6395-0029</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.97.76l.9 3.63a1 1 0 01-.5 1.13l-1.7.85a11.5 11.5 0 006.32 6.32l.85-1.7a1 1 0 011.13-.5l3.63.9a1 1 0 01.76.97V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V5z" />
+        </svg>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-center gap-4 mt-8 fade-in">
+      <a href="tel:010-6395-0029" aria-label="전화" class="icon-circle">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.97.76l.9 3.63a1 1 0 01-.5 1.13l-1.7.85a11.5 11.5 0 006.32 6.32l.85-1.7a1 1 0 011.13-.5l3.63.9a1 1 0 01.76.97V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V5z" />
+        </svg>
+      </a>
+      <a href="mailto:moonleaf.nets@gmail.com" aria-label="채팅 문의" class="icon-circle">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+        </svg>
+      </a>
+      <a href="mailto:moonleaf.nets@gmail.com" aria-label="메일" class="icon-circle">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <section id="about" class="max-w-3xl mx-auto px-6 py-24 my-8 bg-white/5 rounded-2xl">
+    <h2 class="text-3xl font-bold mb-8 fade-in"><span class="gradient-text">소개</span></h2>
+    <p class="text-slate-300 leading-relaxed text-lg fade-in">
+      안녕하세요, 풀스택개발자 <strong class="text-white">돌돌이</strong>입니다.
+      현재 계정권한관리 제품을 보유한 회사에 재직 중이며, <strong class="text-white">팀장</strong>으로서
+      팀원들과 함께 제품 개발과 프로젝트 수행을 이끌고 있습니다.
+      프론트엔드부터 백엔드까지 폭넓은 영역에서 안정적이고 사용하기 편한 서비스를 만드는 것을 목표로 합니다.
+    </p>
+  </section>
+
+  <section id="skills" class="max-w-5xl mx-auto px-6 py-24">
+    <h2 class="text-3xl font-bold mb-12 fade-in"><span class="gradient-text">기술 스택</span></h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+      <div class="skill-card fade-in">
+        <div class="text-4xl mb-3">🌐</div>
+        <h3 class="font-semibold text-lg text-white">HTML</h3>
+        <p class="text-sm text-slate-400 mt-1">시맨틱 마크업</p>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="text-4xl mb-3">🎨</div>
+        <h3 class="font-semibold text-lg text-white">CSS</h3>
+        <p class="text-sm text-slate-400 mt-1">레이아웃 &amp; 스타일링</p>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="text-4xl mb-3">⚡</div>
+        <h3 class="font-semibold text-lg text-white">JavaScript</h3>
+        <p class="text-sm text-slate-400 mt-1">인터랙션 &amp; 로직</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="max-w-5xl mx-auto px-6 py-24">
+    <h2 class="text-3xl font-bold mb-12 fade-in"><span class="gradient-text">프로젝트</span></h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="project-card fade-in">
+        <div class="h-2 rounded-t-xl gradient-bg"></div>
+        <div class="p-6">
+          <h3 class="font-semibold text-lg text-white mb-2">프로젝트 A</h3>
+          <p class="text-sm text-slate-400 mb-4">프로젝트에 대한 간단한 설명을 이곳에 작성하세요.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="text-sm font-medium gradient-text">자세히 보기 →</a>
+        </div>
+      </div>
+      <div class="project-card fade-in">
+        <div class="h-2 rounded-t-xl gradient-bg"></div>
+        <div class="p-6">
+          <h3 class="font-semibold text-lg text-white mb-2">프로젝트 B</h3>
+          <p class="text-sm text-slate-400 mb-4">프로젝트에 대한 간단한 설명을 이곳에 작성하세요.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="text-sm font-medium gradient-text">자세히 보기 →</a>
+        </div>
+      </div>
+      <div class="project-card fade-in">
+        <div class="h-2 rounded-t-xl gradient-bg"></div>
+        <div class="p-6">
+          <h3 class="font-semibold text-lg text-white mb-2">프로젝트 C</h3>
+          <p class="text-sm text-slate-400 mb-4">프로젝트에 대한 간단한 설명을 이곳에 작성하세요.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="text-sm font-medium gradient-text">자세히 보기 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="max-w-3xl mx-auto px-6 py-24 text-center">
+    <h2 class="text-3xl font-bold mb-12 fade-in"><span class="gradient-text">연락처</span></h2>
+    <div class="flex flex-col sm:flex-row justify-center gap-10 fade-in">
+      <a href="mailto:moonleaf.nets@gmail.com" class="contact-card">
+        <span class="text-2xl">✉️</span>
+        <span class="blur-sensitive">moonleaf.nets@gmail.com</span>
+      </a>
+      <a href="tel:010-6395-0029" class="contact-card">
+        <span class="text-2xl">📞</span>
+        <span class="blur-sensitive">010-6395-0029</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="border-t border-white/10 py-16 text-center text-sm text-slate-500">
+  &copy; 2026 돌돌이. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
